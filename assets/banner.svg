@@ -1,0 +1,52 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Gabriel Romero — Cloud, Backend, and Applied AI</title>
+  <desc id="description">A navy and cyan engineering banner with a cloud architecture node pattern.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071426"/>
+      <stop offset="0.55" stop-color="#0B2341"/>
+      <stop offset="1" stop-color="#063A4A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="790" y1="24" x2="1130" y2="235" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" rx="24" fill="url(#background)"/>
+  <path d="M0 208C189 159 321 248 505 205C689 162 781 79 1200 109V260H0V208Z" fill="#0EA5E9" fill-opacity="0.055"/>
+  <path d="M0 226C216 191 367 259 566 218C763 177 925 126 1200 144V260H0V226Z" fill="#2DD4BF" fill-opacity="0.045"/>
+
+  <g opacity="0.62" stroke="url(#accent)" stroke-width="2">
+    <path d="M825 58L934 92L1037 48L1122 111L1047 192L928 169L834 211"/>
+    <path d="M934 92L928 169M1037 48L1047 192M825 58L834 211M1122 111L928 169"/>
+  </g>
+
+  <g fill="#071426" stroke="url(#accent)" stroke-width="3" filter="url(#glow)">
+    <circle cx="825" cy="58" r="8"/>
+    <circle cx="934" cy="92" r="10"/>
+    <circle cx="1037" cy="48" r="8"/>
+    <circle cx="1122" cy="111" r="10"/>
+    <circle cx="1047" cy="192" r="9"/>
+    <circle cx="928" cy="169" r="11"/>
+    <circle cx="834" cy="211" r="8"/>
+  </g>
+
+  <rect x="58" y="51" width="5" height="151" rx="2.5" fill="url(#accent)"/>
+  <text x="92" y="112" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="46" font-weight="700" letter-spacing="-1">
+    Gabriel Romero
+  </text>
+  <text x="94" y="158" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="500" letter-spacing="1.5">
+    CLOUD · BACKEND · APPLIED AI
+  </text>
+  <text x="94" y="194" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="400">
+    Designing understandable systems for real-world problems
+  </text>
+</svg>
